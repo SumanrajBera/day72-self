@@ -1,0 +1,11 @@
+# Self Task: Elastic collison
+- SO today I learned about elastic collison it requires some physics which I didn't understand quite properly but I understood the working.
+- I have picked up the formula for rotating of elements when they collide and resolving the collison based on elastic collison formula.
+- In this theory we have a certain mass to object when they collide the kinetic energy of the elements remain same. 
+- When a heavy element hits light element - THe light element shoots fast and heavy element doesn't slow down
+- When a light element hits heavy element - THe light element rebounds and heavy element doesn't move
+- When they both are equal - They both swap velocities
+- This collison happens in one dimension that's why we require to rotate the points angle and after calculating collison and velocity we rotate it back in places.
+- For reference of elastic collison: https://en.wikipedia.org/wiki/Elastic_collision
+- Reference of the utility functions: https://gist.github.com/christopher4lis/f9ccb589ee8ecf751481f05a8e59b1dc
+- I have created a collison effect using the collison detection and the utility functions.
